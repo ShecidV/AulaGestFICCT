@@ -1,0 +1,14 @@
+/node_modules
+/vendor
+/storage/*.key
+/.env
+/.idea
+/.vscode
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.fleet
+/.nova
+.DS_Store
+Thumbs.db
